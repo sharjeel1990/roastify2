@@ -1,4 +1,3 @@
-
 {
   "name": "vite-react-ts-template",
   "private": true,
@@ -9,7 +8,8 @@
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "vite preview --port 3000"
   },
   "dependencies": {
     "@lumi.new/sdk": "^0.0.10",
@@ -35,6 +35,8 @@
     "typescript": "^5.5.3",
     "typescript-eslint": "^8.3.0",
     "vite": "^5.4.2"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
-
